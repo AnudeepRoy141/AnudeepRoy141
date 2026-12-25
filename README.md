@@ -10,64 +10,75 @@
 
 <!-- coderabbit-ai-generated-section:v1:73051e351cde9ad7d02a7e15fcf23882a0436984f55dc2a52ec05404b518261d -->
 
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:da3b3f970ba0303540dd778a20fcfd48ae562501cdcdf8ca32f01be9ffa89c86 -->
+
+<!-- coderabbit-ai-generated:v1 -->
+
+<!-- coderabbit-ai-generated-section:v1:8ed48d1c1c27bc56b3dee2716aaba56a16092d6813841c1d1c0dd98707bc144b -->
+
 <div align="center">
+
+![Blue gradient header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=120&section=header)
+
+![GenAI, Cloud and DevOps: turning ideas into useful software](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=GenAI+%7C+Cloud+%7C+DevOps;Turning+ideas+into+useful+software)
 
 # Hi, I'm Anudeep 👋
 
-### Data Scientist · AI Engineer · Builder of intelligent systems
+**GenAI · Cloud · DevOps**
 
-I turn data into decisions and ideas into AI systems — from predictive models and scalable data pipelines to LLM-powered agents that can reason, retrieve, and act.
+I enjoy turning ideas into useful software — building intelligent applications, automating the cloud, and making the developer experience a little better along the way.
 
-[![GitHub](https://img.shields.io/badge/GitHub-AnudeepRoy141-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnudeepRoy141) [![Explore my work](https://img.shields.io/badge/Explore%20my%20work-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnudeepRoy141?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-AnudeepRoy141-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnudeepRoy141) [![Repositories](https://img.shields.io/badge/Explore-My%20Work-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnudeepRoy141?tab=repositories)
+
+[![GitHub followers](https://img.shields.io/github/followers/AnudeepRoy141?style=for-the-badge&logo=github&label=Followers&color=2563eb)](https://github.com/AnudeepRoy141?tab=followers) ![Profile views](https://komarev.com/ghpvc/?username=AnudeepRoy141&label=Profile%20views&color=2563eb&style=for-the-badge)
 
 </div>
 
 ---
 
-## 👋 About me
+## 👋 A little about me
 
-I'm a data scientist and AI engineer passionate about solving meaningful problems with data. My work spans machine learning, big data, predictive analytics, and cloud platforms — connecting rigorous analysis with practical engineering to build solutions that last.
+I'm an engineer who likes working where **AI, infrastructure, and developer experience** meet. I bring a data science and machine learning perspective to building practical systems, from the first experiment to a reliable workflow people can use.
 
-Today, I'm especially excited about **autonomous AI systems**: combining the strengths of language models, retrieval, and reliable workflows to create useful experiences grounded in real-world context.
+I'm especially interested in GenAI applications, thoughtful automation, and the small tools that make a big difference to how teams build.
 
-## 🎯 What I focus on
+## ✨ What I build
 
-- **Machine learning & predictive analytics** — turning complex data into models, insights, and better decisions.
-- **Big data & cloud AI** — designing scalable data and AI workflows for real-world workloads.
-- **Agentic AI & LLMs** — building intelligent applications that reason, use tools, and coordinate multi-step tasks.
-- **RAG & knowledge systems** — connecting language models to relevant information for grounded responses.
-- **MLOps** — bringing structure to experimentation, deployment, monitoring, and the model lifecycle.
+- **🤖 GenAI applications** — LLM-powered experiences, retrieval-augmented generation, and agentic workflows that connect models with useful context and tools.
+- **☁️ Cloud automation** — repeatable workflows that help move ideas from development toward deployment.
+- **🛠️ Developer tools** — practical utilities and processes that make building, testing, and shipping smoother.
+- **📊 Data & ML solutions** — predictive models and data-driven applications designed around real problems.
 
-## 🛠️ Tools & technologies
+## 🧰 My toolkit
 
 <div align="center">
 
-**Data & machine learning**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-
-**AI engineering & delivery**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-5B5BD6?style=for-the-badge&logo=googlegemini&logoColor=white) ![Cloud AI](https://img.shields.io/badge/Cloud%20AI-2563EB?style=for-the-badge&logo=cloudflare&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GenAI](https://img.shields.io/badge/Generative%20AI-6D5CE7?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat-square) ![Cloud](https://img.shields.io/badge/Cloud-0891B2?style=flat-square) ![DevOps](https://img.shields.io/badge/DevOps-0F766E?style=flat-square) ![CI/CD](https://img.shields.io/badge/CI%2FCD-7C3AED?style=flat-square)
 
 </div>
 
-## 🤖 Building with AI
+## 🚀 Featured projects
 
-I enjoy bringing the pieces together to make AI useful beyond a demo:
+### 🌾 [Crops Intelligence System](https://github.com/AnudeepRoy141/Crops-Intelligence-System)
+An agricultural intelligence platform bringing together LLM integrations, crop recommendations, and forecasting to support data-driven decisions.
 
-- **Agentic workflows:** using LangChain and LangGraph to orchestrate agents, tools, and multi-step processes.
-- **LLM applications:** shaping language model experiences around clear tasks, evaluation, and practical outcomes.
-- **Retrieval-augmented generation:** pairing LLMs with relevant knowledge to improve context and grounding.
-- **Cloud AI & MLOps:** thinking through the path from experimentation to deployment, observability, and iteration.
+### 🌱 [Crop recommendation](https://github.com/AnudeepRoy141/crop-recommendation)
+A machine learning project that recommends crops using soil and environmental data.
 
-## 📂 Explore my work
+### 💻 [Code](https://github.com/AnudeepRoy141/code)
+A home for more of my work and experiments. Explore the repository and see what I'm building next.
 
-- 🌱 [**Crops Intelligence System**](https://github.com/AnudeepRoy141/Crops-Intelligence-System) — crop recommendations based on location and weather, with a solution chatbot.
-- 🌾 [**Crop recommendation**](https://github.com/AnudeepRoy141/crop-recommendation) — a crop recommendation project.
-- 💻 [**More repositories**](https://github.com/AnudeepRoy141?tab=repositories) — explore more of my work on GitHub.
+<div align="center">
 
-## 📊 GitHub activity
+[**Browse all repositories →**](https://github.com/AnudeepRoy141?tab=repositories)
+
+</div>
+
+## 📈 GitHub activity
 
 <div align="center">
 
@@ -77,7 +88,9 @@ I enjoy bringing the pieces together to make AI useful beyond a demo:
 
 ## 🤝 Let's connect
 
-I'm always interested in conversations about data science, applied AI, and building thoughtful products. Connect with me on [GitHub](https://github.com/AnudeepRoy141) or explore my [repositories](https://github.com/AnudeepRoy141?tab=repositories).
+Have an idea, an interesting problem, or a project to collaborate on? I'd love to hear about it. Find me on [GitHub](https://github.com/AnudeepRoy141).
+
+<!-- Add verified portfolio, LinkedIn, resume, Medium, and YouTube links here. -->
 
 <div align="center">
 
@@ -85,6 +98,10 @@ I'm always interested in conversations about data science, applied AI, and build
 
 </div>
 
+
+<!-- /coderabbit-ai-generated:v1 -->
+
+<!-- /coderabbit-ai-generated:v1 -->
 
 <!-- /coderabbit-ai-generated:v1 -->
 
